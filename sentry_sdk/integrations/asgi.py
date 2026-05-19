@@ -65,11 +65,7 @@ _DEFAULT_TRANSACTION_NAME = "generic ASGI request"
 TRANSACTION_STYLE_VALUES = ("endpoint", "url")
 
 
-# Vendored: https://github.com/Kludex/uvicorn/blob/b224045f5900b7f766743bcb16ba9fc3adea2606/uvicorn/_compat.py#L10-L13
-if sys.version_info >= (3, 14):
-    from inspect import iscoroutinefunction
-else:
-    from asyncio import iscoroutinefunction
+from inspect import iscoroutinefunction
 
 
 def _capture_exception(exc: "Any", mechanism_type: str = "asgi") -> None:

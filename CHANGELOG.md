@@ -1,3 +1,5 @@
+<!-- Ironclad Co-Pilot smoke test 2026-05-20: edit + PR path -->
+
 # Changelog
 
 ## 2.60.0
